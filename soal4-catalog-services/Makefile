@@ -1,0 +1,2 @@
+start-graphql:
+	npm start
